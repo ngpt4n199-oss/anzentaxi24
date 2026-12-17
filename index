@@ -1,0 +1,1004 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Taxi Anzen (AZ Taxi) Cao Lãnh - Dịch Vụ Xe Đời Mới 24/7: 0339 464 669</title>
+    <meta name="description" content="Dịch vụ Taxi Anzen (AZ Taxi) cao cấp tại TP. Cao Lãnh, Đồng Tháp. Trọn vẹn từ A đến Z - Vững tâm trên mọi hành trình. Gọi ngay 0339464669!">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --bg-dark: #0a0a0c;
+            --bg-card: #141418;
+            --bg-card-hover: #1c1c22;
+            --gold: #d4af37;
+            --gold-light: #f3e5ab;
+            --gold-dark: #aa820a;
+            --gold-gradient: linear-gradient(135deg, #f3e5ab 0%, #d4af37 50%, #aa820a 100%);
+            --zalo-blue: #0068ff;
+            --call-red: #dc2626;
+            --text-light: #f8fafc;
+            --text-muted: #94a3b8;
+            --border-gold: 1px solid rgba(212, 175, 55, 0.45);
+            --border-gold-strong: 2px solid #d4af37;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Be Vietnam Pro', sans-serif;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background-color: var(--bg-dark);
+            color: var(--text-light);
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 1160px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Header */
+        header {
+            background-color: rgba(10, 10, 12, 0.95);
+            border-bottom: var(--border-gold);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            backdrop-filter: blur(10px);
+        }
+
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            height: 75px;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            text-decoration: none;
+            font-weight: 800;
+            font-size: 1.4rem;
+            letter-spacing: 0.5px;
+        }
+
+        .logo-badge {
+            background: var(--gold-gradient);
+            color: #000;
+            padding: 4px 12px;
+            border-radius: 6px;
+            font-size: 1.05rem;
+            font-weight: 800;
+            box-shadow: 0 0 12px rgba(212, 175, 55, 0.4);
+        }
+
+        .logo-text {
+            background: var(--gold-gradient);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .nav-links {
+            display: flex;
+            list-style: none;
+            gap: 28px;
+            align-items: center;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: var(--text-light);
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+
+        .nav-links a:hover {
+            color: var(--gold);
+        }
+
+        .btn-header-call {
+            background: var(--gold-gradient);
+            color: #000 !important;
+            padding: 10px 22px;
+            border-radius: 50px;
+            font-weight: 700 !important;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            box-shadow: 0 4px 15px rgba(212, 175, 55, 0.35);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .btn-header-call:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(212, 175, 55, 0.55);
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(rgba(10, 10, 12, 0.82), rgba(10, 10, 12, 0.92)), 
+                        url('https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?auto=format&fit=crop&w=1600&q=80') center/cover no-repeat;
+            padding: 100px 0 90px;
+            text-align: center;
+            border-bottom: var(--border-gold);
+        }
+
+        .hero-badge {
+            display: inline-block;
+            background: rgba(212, 175, 55, 0.12);
+            color: var(--gold-light);
+            border: var(--border-gold-strong);
+            padding: 7px 20px;
+            border-radius: 50px;
+            font-weight: 600;
+            font-size: 0.92rem;
+            margin-bottom: 24px;
+            letter-spacing: 0.5px;
+        }
+
+        .hero h1 {
+            font-size: 2.9rem;
+            font-weight: 800;
+            margin-bottom: 14px;
+            line-height: 1.25;
+        }
+
+        .hero h1 span {
+            background: var(--gold-gradient);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        /* Slogan Style */
+        .hero-slogan {
+            display: inline-block;
+            font-size: 1.35rem;
+            font-weight: 700;
+            font-style: italic;
+            letter-spacing: 0.5px;
+            margin-bottom: 22px;
+            padding: 8px 24px;
+            background: var(--gold-gradient);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            border-top: 1px solid rgba(212, 175, 55, 0.35);
+            border-bottom: 1px solid rgba(212, 175, 55, 0.35);
+        }
+
+        .hero p {
+            font-size: 1.12rem;
+            max-width: 720px;
+            margin: 0 auto 38px;
+            color: #cbd5e1;
+        }
+
+        .hero-buttons {
+            display: flex;
+            justify-content: center;
+            gap: 18px;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            padding: 15px 32px;
+            border-radius: 50px;
+            font-size: 1.08rem;
+            font-weight: 700;
+            text-decoration: none;
+            transition: all 0.3s ease;
+            border: none;
+            cursor: pointer;
+        }
+
+        .btn-gold {
+            background: var(--gold-gradient);
+            color: #000;
+            box-shadow: 0 5px 20px rgba(212, 175, 55, 0.4);
+        }
+
+        .btn-gold:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 25px rgba(212, 175, 55, 0.6);
+        }
+
+        .btn-zalo {
+            background-color: var(--zalo-blue);
+            color: #fff;
+            border: 1px solid rgba(255, 255, 255, 0.25);
+            box-shadow: 0 5px 20px rgba(0, 104, 255, 0.4);
+        }
+
+        .btn-zalo:hover {
+            background-color: #0052cc;
+            transform: translateY(-3px);
+        }
+
+        /* Section Common */
+        .section {
+            padding: 80px 0;
+        }
+
+        .section-alt {
+            background-color: #0f0f13;
+            border-top: var(--border-gold);
+            border-bottom: var(--border-gold);
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+
+        .section-title h2 {
+            font-size: 2.1rem;
+            font-weight: 800;
+            margin-bottom: 12px;
+            background: var(--gold-gradient);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .section-title .divider {
+            width: 80px;
+            height: 3px;
+            background: var(--gold-gradient);
+            margin: 0 auto 14px;
+            border-radius: 2px;
+        }
+
+        .section-title p {
+            color: var(--text-muted);
+            font-size: 1.05rem;
+        }
+
+        /* 4 Khung Ảnh Giới Thiệu Đội Xe */
+        .fleet-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 24px;
+        }
+
+        .fleet-card {
+            background: var(--bg-card);
+            border: var(--border-gold);
+            border-radius: 16px;
+            overflow: hidden;
+            transition: transform 0.35s ease, box-shadow 0.35s ease, border-color 0.35s ease;
+            position: relative;
+        }
+
+        .fleet-card:hover {
+            transform: translateY(-6px);
+            border-color: var(--gold);
+            box-shadow: 0 12px 30px rgba(212, 175, 55, 0.22);
+        }
+
+        .fleet-img-wrap {
+            width: 100%;
+            height: 210px;
+            overflow: hidden;
+            border-bottom: var(--border-gold);
+            position: relative;
+            background-color: #1e1e24;
+        }
+
+        .fleet-img-wrap img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s ease;
+        }
+
+        .fleet-card:hover .fleet-img-wrap img {
+            transform: scale(1.07);
+        }
+
+        .fleet-badge {
+            position: absolute;
+            top: 12px;
+            left: 12px;
+            background: rgba(10, 10, 12, 0.85);
+            color: var(--gold-light);
+            border: 1px solid var(--gold);
+            padding: 4px 12px;
+            border-radius: 50px;
+            font-size: 0.78rem;
+            font-weight: 700;
+        }
+
+        .fleet-info {
+            padding: 20px;
+            text-align: center;
+        }
+
+        .fleet-info h3 {
+            color: var(--gold-light);
+            font-size: 1.2rem;
+            margin-bottom: 8px;
+        }
+
+        .fleet-info p {
+            color: var(--text-muted);
+            font-size: 0.92rem;
+            margin-bottom: 16px;
+        }
+
+        .fleet-btn {
+            display: inline-block;
+            padding: 8px 20px;
+            border: 1px solid var(--gold);
+            border-radius: 50px;
+            color: var(--gold-light);
+            text-decoration: none;
+            font-size: 0.9rem;
+            font-weight: 600;
+            transition: all 0.3s;
+        }
+
+        .fleet-btn:hover {
+            background: var(--gold-gradient);
+            color: #000;
+        }
+
+        /* Features Grid */
+        .grid-3 {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+        }
+
+        .card {
+            background: var(--bg-card);
+            padding: 32px 26px;
+            border-radius: 16px;
+            border: var(--border-gold);
+            text-align: center;
+            transition: all 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            background: var(--bg-card-hover);
+            border-color: var(--gold);
+            box-shadow: 0 10px 25px rgba(212, 175, 55, 0.15);
+        }
+
+        .card-icon {
+            width: 68px;
+            height: 68px;
+            background: rgba(212, 175, 55, 0.1);
+            border: 1px solid var(--gold);
+            color: var(--gold);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.7rem;
+            margin: 0 auto 20px;
+        }
+
+        .card h3 {
+            font-size: 1.25rem;
+            margin-bottom: 12px;
+            color: var(--gold-light);
+        }
+
+        .card p {
+            color: var(--text-muted);
+            font-size: 0.95rem;
+        }
+
+        /* Pricing Cards (Dễ nhìn nhất) */
+        .pricing-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+            gap: 28px;
+            align-items: stretch;
+        }
+
+        .price-card {
+            background: linear-gradient(180deg, #16161b 0%, #0e0e12 100%);
+            border: var(--border-gold-strong);
+            border-radius: 20px;
+            padding: 34px 26px;
+            text-align: center;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            box-shadow: 0 12px 35px rgba(0, 0, 0, 0.45);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            position: relative;
+        }
+
+        .price-card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 15px 40px rgba(212, 175, 55, 0.25);
+        }
+
+        .price-card.featured {
+            background: linear-gradient(180deg, #211c0c 0%, #100e09 100%);
+            border: 2px solid #f3e5ab;
+        }
+
+        .price-tag {
+            position: absolute;
+            top: -14px;
+            left: 50%;
+            transform: translateX(-50%);
+            background: var(--gold-gradient);
+            color: #000;
+            font-size: 0.8rem;
+            font-weight: 800;
+            padding: 5px 16px;
+            border-radius: 50px;
+            letter-spacing: 0.5px;
+            text-transform: uppercase;
+            white-space: nowrap;
+        }
+
+        .price-card h3 {
+            font-size: 1.45rem;
+            color: var(--gold-light);
+            font-weight: 800;
+            margin-bottom: 18px;
+            text-transform: uppercase;
+        }
+
+        .price-highlight {
+            background: rgba(212, 175, 55, 0.08);
+            border: 1px dashed rgba(212, 175, 55, 0.5);
+            border-radius: 14px;
+            padding: 18px 14px;
+            margin-bottom: 20px;
+        }
+
+        .price-row {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 8px 4px;
+            font-size: 1.05rem;
+        }
+
+        .price-row:not(:last-child) {
+            border-bottom: 1px solid rgba(212, 175, 55, 0.2);
+            margin-bottom: 6px;
+            padding-bottom: 12px;
+        }
+
+        .price-label {
+            color: #cbd5e1;
+            font-weight: 500;
+        }
+
+        .price-value {
+            font-size: 1.35rem;
+            font-weight: 800;
+            background: var(--gold-gradient);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .price-contract {
+            font-size: 1.55rem;
+            font-weight: 800;
+            background: var(--gold-gradient);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            padding: 12px 0;
+            line-height: 1.3;
+        }
+
+        .price-note {
+            color: var(--text-muted);
+            font-size: 0.92rem;
+            margin-bottom: 24px;
+        }
+
+        /* Booking Form */
+        .booking-box {
+            max-width: 780px;
+            margin: 0 auto;
+            background: var(--bg-card);
+            padding: 38px;
+            border-radius: 18px;
+            border: var(--border-gold-strong);
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.6);
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        .form-group label {
+            display: block;
+            font-weight: 600;
+            margin-bottom: 8px;
+            color: var(--gold-light);
+        }
+
+        .form-control {
+            width: 100%;
+            padding: 13px 16px;
+            background-color: #0a0a0c;
+            border: 1px solid rgba(212, 175, 55, 0.4);
+            border-radius: 10px;
+            color: #fff;
+            font-size: 1rem;
+            outline: none;
+            transition: border-color 0.3s, box-shadow 0.3s;
+        }
+
+        .form-control:focus {
+            border-color: var(--gold);
+            box-shadow: 0 0 10px rgba(212, 175, 55, 0.25);
+        }
+
+        .form-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 18px;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #050507;
+            border-top: var(--border-gold-strong);
+            color: var(--text-muted);
+            padding: 55px 0 95px;
+            text-align: center;
+        }
+
+        footer h3 {
+            background: var(--gold-gradient);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            font-size: 1.6rem;
+            font-weight: 800;
+            margin-bottom: 8px;
+        }
+
+        .footer-slogan {
+            color: var(--gold-light);
+            font-style: italic;
+            font-size: 1rem;
+            margin-bottom: 14px;
+        }
+
+        footer p {
+            margin-bottom: 8px;
+        }
+
+        .footer-phone {
+            color: var(--gold);
+            font-size: 1.5rem;
+            font-weight: 800;
+            text-decoration: none;
+            letter-spacing: 1px;
+        }
+
+        /* Floating Buttons (Desktop) */
+        .floating-contact {
+            position: fixed;
+            bottom: 24px;
+            right: 24px;
+            display: flex;
+            flex-direction: column;
+            gap: 14px;
+            z-index: 9999;
+        }
+
+        .float-btn {
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #fff;
+            font-size: 1.5rem;
+            text-decoration: none;
+            border: 2px solid var(--gold);
+            box-shadow: 0 4px 18px rgba(0, 0, 0, 0.5);
+            transition: transform 0.3s;
+            animation: pulseGold 2s infinite;
+        }
+
+        .float-btn:hover {
+            transform: scale(1.1);
+            animation: none;
+        }
+
+        .float-zalo {
+            background-color: var(--zalo-blue);
+            font-weight: 800;
+            font-size: 0.9rem;
+        }
+
+        .float-call {
+            background-color: var(--call-red);
+        }
+
+        @keyframes pulseGold {
+            0% { box-shadow: 0 0 0 0 rgba(212, 175, 55, 0.7); }
+            70% { box-shadow: 0 0 0 15px rgba(212, 175, 55, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(212, 175, 55, 0); }
+        }
+
+        /* Mobile Bottom Bar */
+        .mobile-sticky-bar {
+            display: none;
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            background: #0a0a0c;
+            border-top: var(--border-gold-strong);
+            z-index: 9998;
+        }
+
+        .mobile-sticky-bar a {
+            flex: 1;
+            text-align: center;
+            padding: 15px 10px;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 1rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+        }
+
+        .m-call {
+            background: var(--gold-gradient);
+            color: #000;
+        }
+
+        .m-zalo {
+            background: var(--zalo-blue);
+            color: #fff;
+        }
+
+        @media (max-width: 768px) {
+            .nav-links {
+                display: none;
+            }
+            .hero h1 {
+                font-size: 2rem;
+            }
+            .hero-slogan {
+                font-size: 1.05rem;
+                padding: 8px 14px;
+            }
+            .form-row {
+                grid-template-columns: 1fr;
+            }
+            .floating-contact {
+                display: none;
+            }
+            .mobile-sticky-bar {
+                display: flex;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="container navbar">
+            <a href="#" class="logo">
+                <span class="logo-badge">AZ</span>
+                <span class="logo-text">TAXI ANZEN</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="#doi-xe">Đội xe</a></li>
+                <li><a href="#bang-gia">Bảng giá</a></li>
+                <li><a href="#dich-vu">Dịch vụ</a></li>
+                <li><a href="#dat-xe">Đặt xe</a></li>
+                <li>
+                    <a href="tel:0339464669" class="btn-header-call">
+                        <i class="fa-solid fa-phone"></i> 0339 464 669
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </header>
+
+    <!-- Hero -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-badge"><i class="fa-solid fa-crown"></i> Đẳng Cấp & An Toàn Tại Cao Lãnh</div>
+            <h1>Taxi Anzen (<span>AZ Taxi</span>)<br>Phục Vụ 24/7 Chuyên Nghiệp</h1>
+            <div class="hero-slogan">“Trọn vẹn từ A đến Z – Vững tâm trên mọi hành trình.”</div>
+            <p>Đội xe 4 chỗ, 7 chỗ đời mới, sạch sẽ cùng dịch vụ xe 16 chỗ hợp đồng báo giá trọn gói. Đón nhanh tại TP. Cao Lãnh, Đồng Tháp và đi các tỉnh lân cận.</p>
+            <div class="hero-buttons">
+                <a href="tel:0339464669" class="btn btn-gold">
+                    <i class="fa-solid fa-phone-volume"></i> Gọi Ngay: 0339 464 669
+                </a>
+                <a href="https://zalo.me/0339464669" target="_blank" class="btn btn-zalo">
+                    <i class="fa-solid fa-comment-dots"></i> Nhắn Tin Zalo
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bảng Giá Cước Rõ Ràng & Dễ Nhìn Nhất -->
+    <section id="bang-gia" class="section section-alt">
+        <div class="container">
+            <div class="section-title">
+                <h2>Bảng Giá Cước</h2>
+                <div class="divider"></div>
+                <p>Giá cước minh bạch, rõ ràng – Gọi ngay để đặt xe nhanh chóng</p>
+            </div>
+            <div class="pricing-grid">
+                <!-- Thẻ Xe 4 Chỗ -->
+                <div class="price-card featured">
+                    <div class="price-tag">Phổ Biến Nhất</div>
+                    <div>
+                        <h3><i class="fa-solid fa-car-side"></i> Xe 4 Chỗ</h3>
+                        <div class="price-highlight">
+                            <div class="price-row">
+                                <span class="price-label">Giá mở cửa</span>
+                                <span class="price-value">10.000đ</span>
+                            </div>
+                            <div class="price-row">
+                                <span class="price-label">Giá cước / km</span>
+                                <span class="price-value">15.000đ/km</span>
+                            </div>
+                        </div>
+                        <p class="price-note">Phục vụ taxi 24/7 nội ô Cao Lãnh và đi tỉnh. Xe sạch đẹp, đón nhanh 5-10 phút.</p>
+                    </div>
+                    <a href="tel:0339464669" class="btn btn-gold" style="width: 100%; padding: 13px;">
+                        <i class="fa-solid fa-phone"></i> Gọi Xe 4 Chỗ
+                    </a>
+                </div>
+
+                <!-- Thẻ Xe 7 Chỗ -->
+                <div class="price-card">
+                    <div>
+                        <h3><i class="fa-solid fa-van-shuttle"></i> Xe 7 Chỗ</h3>
+                        <div class="price-highlight">
+                            <div class="price-row">
+                                <span class="price-label">Giá mở cửa</span>
+                                <span class="price-value">15.000đ</span>
+                            </div>
+                            <div class="price-row">
+                                <span class="price-label">Giá cước / km</span>
+                                <span class="price-value">18.000đ/km</span>
+                            </div>
+                        </div>
+                        <p class="price-note">Không gian rộng rãi, cốp lớn thoải mái hành lý cho gia đình & nhóm bạn.</p>
+                    </div>
+                    <a href="tel:0339464669" class="btn btn-gold" style="width: 100%; padding: 13px;">
+                        <i class="fa-solid fa-phone"></i> Gọi Xe 7 Chỗ
+                    </a>
+                </div>
+
+                <!-- Thẻ Xe 16 Chỗ -->
+                <div class="price-card">
+                    <div>
+                        <h3><i class="fa-solid fa-bus-simple"></i> Xe 16 Chỗ</h3>
+                        <div class="price-highlight">
+                            <div class="price-contract">
+                                ALO BÁO GIÁ<br>HỢP ĐỒNG
+                            </div>
+                        </div>
+                        <p class="price-note">Chuyên chạy hợp đồng du lịch, cưới hỏi, công tác theo tuyến (không chạy taxi lẻ).</p>
+                    </div>
+                    <a href="https://zalo.me/0339464669" target="_blank" class="btn btn-zalo" style="width: 100%; padding: 13px;">
+                        <i class="fa-solid fa-comment-dots"></i> Alo / Zalo Báo Giá
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4 Khung Tải Ảnh Giới Thiệu Xe -->
+    <section id="doi-xe" class="section">
+        <div class="container">
+            <div class="section-title">
+                <h2>Đội Xe Phục Vụ</h2>
+                <div class="divider"></div>
+                <p>Xe đời mới, nội thất rộng rãi, luôn được vệ sinh sạch sẽ trước mỗi chuyến đi</p>
+            </div>
+
+            <div class="fleet-grid">
+                <!-- Khung ảnh 1 -->
+                <div class="fleet-card">
+                    <div class="fleet-img-wrap">
+                        <span class="fleet-badge">Xe 4 Chỗ</span>
+                        <!-- Thay tên file "xe1.jpg" bằng ảnh của bạn khi tải lên GitHub -->
+                        <img src="https://images.unsplash.com/photo-1550355291-bbee04a92027?auto=format&fit=crop&w=800&q=80" alt="Xe 4 chỗ Taxi Anzen">
+                    </div>
+                    <div class="fleet-info">
+                        <h3>Xe 4 Chỗ Tiêu Chuẩn</h3>
+                        <p>Gọn gàng, êm ái, tiết kiệm chi phí. Phù hợp đi nội ô Cao Lãnh và đi tỉnh 1-3 khách.</p>
+                        <a href="tel:0339464669" class="fleet-btn"><i class="fa-solid fa-phone"></i> Đặt Xe 4 Chỗ</a>
+                    </div>
+                </div>
+
+                <!-- Khung ảnh 2 -->
+                <div class="fleet-card">
+                    <div class="fleet-img-wrap">
+                        <span class="fleet-badge">Xe 7 Chỗ</span>
+                        <!-- Thay tên file "xe2.jpg" bằng ảnh của bạn khi tải lên GitHub -->
+                        <img src="https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?auto=format&fit=crop&w=800&q=80" alt="Xe 7 chỗ Taxi Anzen">
+                    </div>
+                    <div class="fleet-info">
+                        <h3>Xe 7 Chỗ Rộng Rãi</h3>
+                        <p>Khoang hành lý lớn, điều hòa mát lạnh. Lý tưởng cho gia đình, nhóm bạn đi sân bay, du lịch.</p>
+                        <a href="tel:0339464669" class="fleet-btn"><i class="fa-solid fa-phone"></i> Đặt Xe 7 Chỗ</a>
+                    </div>
+                </div>
+
+                <!-- Khung ảnh 3 -->
+                <div class="fleet-card">
+                    <div class="fleet-img-wrap">
+                        <span class="fleet-badge">Hợp Đồng 16 Chỗ</span>
+                        <!-- Thay tên file "xe3.jpg" bằng ảnh của bạn khi tải lên GitHub -->
+                        <img src="https://images.unsplash.com/photo-1570125909232-eb263c188f7e?auto=format&fit=crop&w=800&q=80" alt="Xe 16 chỗ hợp đồng">
+                    </div>
+                    <div class="fleet-info">
+                        <h3>Xe 16 Chỗ (Báo Giá Hợp Đồng)</h3>
+                        <p>Nhận chạy hợp đồng đoàn du lịch, cưới hỏi, công tác. Vui lòng liên hệ báo giá trọn gói.</p>
+                        <a href="https://zalo.me/0339464669" target="_blank" class="fleet-btn"><i class="fa-solid fa-comment-dots"></i> Zalo Báo Giá</a>
+                    </div>
+                </div>
+
+                <!-- Khung ảnh 4 -->
+                <div class="fleet-card">
+                    <div class="fleet-img-wrap">
+                        <span class="fleet-badge">Nội Thất Sạch Đẹp</span>
+                        <!-- Thay tên file "xe4.jpg" bằng ảnh của bạn khi tải lên GitHub -->
+                        <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=800&q=80" alt="Nội thất xe sang trọng">
+                    </div>
+                    <div class="fleet-info">
+                        <h3>Không Gian Thoải Mái</h3>
+                        <p>Ghế ngồi êm ái, không mùi khó chịu, phục vụ nước suối và khăn lạnh theo yêu cầu.</p>
+                        <a href="tel:0339464669" class="fleet-btn"><i class="fa-solid fa-phone"></i> Gọi Tổng Đài</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Dịch vụ -->
+    <section id="dich-vu" class="section section-alt">
+        <div class="container">
+            <div class="section-title">
+                <h2>Dịch Vụ Nổi Bật</h2>
+                <div class="divider"></div>
+                <p>Cam kết uy tín - đúng giờ - an toàn trên mọi nẻo đường</p>
+            </div>
+            <div class="grid-3">
+                <div class="card">
+                    <div class="card-icon"><i class="fa-solid fa-taxi"></i></div>
+                    <h3>Đón Nhanh Cao Lãnh</h3>
+                    <p>Phục vụ 24/7 tại TP. Cao Lãnh, các phường xã lân cận. Có mặt nhanh chỉ sau 5 - 10 phút gọi xe.</p>
+                </div>
+                <div class="card">
+                    <div class="card-icon"><i class="fa-solid fa-plane-departure"></i></div>
+                    <h3>Đưa Đón Sân Bay & Đi Tỉnh</h3>
+                    <p>Chuyên tuyến Cao Lãnh đi Cần Thơ, TP.HCM, Sân bay Tân Sơn Nhất và các tỉnh miền Tây.</p>
+                </div>
+                <div class="card">
+                    <div class="card-icon"><i class="fa-solid fa-shield-halved"></i></div>
+                    <h3>An Toàn & Minh Bạch</h3>
+                    <p>Tài xế kinh nghiệm, nhiệt tình, lịch sự. Báo giá rõ ràng trước chuyến đi, không phát sinh chi phí ẩn.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Form đặt xe nhanh -->
+    <section id="dat-xe" class="section">
+        <div class="container">
+            <div class="section-title">
+                <h2>Đặt Xe Nhanh Qua Zalo</h2>
+                <div class="divider"></div>
+                <p>Nhập thông tin chuyến đi để gửi ngay qua Zalo tổng đài AZ Taxi</p>
+            </div>
+            <div class="booking-box">
+                <form id="zaloBookingForm">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="pickup">Điểm đón</label>
+                            <input type="text" id="pickup" class="form-control" placeholder="VD: Bến xe Cao Lãnh" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="dropoff">Điểm đến</label>
+                            <input type="text" id="dropoff" class="form-control" placeholder="VD: Sân bay Tân Sơn Nhất" required>
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="carType">Loại xe cần đặt</label>
+                            <select id="carType" class="form-control">
+                                <option value="Xe 4 chỗ (Mở cửa 10k - 15k/km)">Xe 4 chỗ (Mở cửa 10k - 15k/km)</option>
+                                <option value="Xe 7 chỗ (Mở cửa 15k - 18k/km)">Xe 7 chỗ (Mở cửa 15k - 18k/km)</option>
+                                <option value="Xe 16 chỗ (Báo giá hợp đồng)">Xe 16 chỗ (Báo giá hợp đồng)</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Số điện thoại của bạn</label>
+                            <input type="tel" id="phone" class="form-control" placeholder="Nhập SĐT liên hệ" required>
+                        </div>
+                    </div>
+                    <button type="submit" class="btn btn-gold" style="width: 100%; border-radius: 10px;">
+                        <i class="fa-solid fa-paper-plane"></i> Gửi Yêu Cầu Đặt Xe Qua Zalo
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <h3>TAXI ANZEN (AZ TAXI) - CAO LÃNH</h3>
+            <div class="footer-slogan">“Trọn vẹn từ A đến Z – Vững tâm trên mọi hành trình.”</div>
+            <p>Khu vực hoạt động: TP. Cao Lãnh, Đồng Tháp & Hợp đồng đi các tỉnh</p>
+            <p>Hotline / Zalo 24/7: <a href="tel:0339464669" class="footer-phone">0339 464 669</a></p>
+            <p style="margin-top: 22px; font-size: 0.85rem; color: #64748b;">© 2026 Taxi Anzen (AZ Taxi) Cao Lãnh. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Nút nổi (Desktop) -->
+    <div class="floating-contact">
+        <a href="https://zalo.me/0339464669" target="_blank" class="float-btn float-zalo" title="Nhắn tin Zalo">Zalo</a>
+        <a href="tel:0339464669" class="float-btn float-call" title="Gọi ngay"><i class="fa-solid fa-phone"></i></a>
+    </div>
+
+    <!-- Thanh dính đáy (Mobile) -->
+    <div class="mobile-sticky-bar">
+        <a href="tel:0339464669" class="m-call"><i class="fa-solid fa-phone"></i> Gọi: 0339 464 669</a>
+        <a href="https://zalo.me/0339464669" target="_blank" class="m-zalo"><i class="fa-solid fa-comment-dots"></i> Zalo Đặt Xe</a>
+    </div>
+
+    <script>
+        document.getElementById('zaloBookingForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const pickup = document.getElementById('pickup').value;
+            const dropoff = document.getElementById('dropoff').value;
+            const carType = document.getElementById('carType').value;
+            const phone = document.getElementById('phone').value;
+
+            const message = `Chào AZ Taxi, tôi cần đặt xe:\n- Điểm đón: ${pickup}\n- Điểm đến: ${dropoff}\n- Loại xe: ${carType}\n- SĐT: ${phone}`;
+            
+            if (navigator.clipboard) {
+                navigator.clipboard.writeText(message).then(() => {
+                    alert('Đã sao chép thông tin đặt xe! Bạn chỉ cần nhấn Dán (Paste) trong cửa sổ Zalo nhé.');
+                    window.open('https://zalo.me/0339464669', '_blank');
+                }).catch(() => {
+                    window.open('https://zalo.me/0339464669', '_blank');
+                });
+            } else {
+                window.open('https://zalo.me/0339464669', '_blank');
+            }
+        });
+    </script>
+</body>
+</html>
