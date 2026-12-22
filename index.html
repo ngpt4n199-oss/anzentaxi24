@@ -675,6 +675,12 @@
     }
     .ai-msg.bot { background: var(--white); color: var(--text); border: 1px solid #e2e8f0; align-self: flex-start; }
     .ai-msg.user { background: var(--navy-2); color: var(--white); align-self: flex-end; }
+    .ai-actions { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 6px; }
+    .ai-actions a {
+      background: var(--zalo); color: var(--white); padding: 5px 10px; border-radius: 8px;
+      font-size: 0.78rem; font-weight: 800;
+    }
+    .ai-actions a.call { background: var(--call); }
     .ai-form {
       display: flex; gap: 6px; padding: 10px; background: var(--white); border-top: 1px solid #e2e8f0;
     }
@@ -1091,10 +1097,10 @@
       <button type="button" onclick="sendQuickAi('Đặt xe ngay')">Đặt xe</button>
     </div>
     <div class="ai-messages" id="aiMessages">
-      <div class="ai-msg bot">Chào bạn, mình là AI hỗ trợ của Taxi Anzen (AZ Taxi) Cao Lãnh. Bạn cần hỏi giá cước, tuyến đi tỉnh hay đặt xe nhanh?</div>
+      <div class="ai-msg bot">Chào bạn, mình là trợ lý của Taxi Anzen (AZ Taxi) Cao Lãnh. Bạn có thể nhập số km (VD: "15km xe 7 chỗ"), hỏi tuyến đi tỉnh hoặc bấm đặt xe nhanh.</div>
     </div>
     <form class="ai-form" onsubmit="submitAiChat(event)">
-      <input id="aiInput" type="text" placeholder="Nhập câu hỏi (VD: đi 15km xe 4 chỗ)..." autocomplete="off" />
+      <input id="aiInput" type="text" placeholder="Nhập câu hỏi (VD: 15km xe 7 chỗ)..." autocomplete="off" />
       <button type="submit">Gửi</button>
     </form>
   </div>
@@ -1157,11 +1163,20 @@
       }
     }
 
-    function appendAiMessage(text, sender) {
+    function appendAiMessage(text, sender, showActions = false) {
       const box = document.getElementById('aiMessages');
       const div = document.createElement('div');
       div.className = 'ai-msg ' + sender;
       div.textContent = text;
+      if (showActions && sender === 'bot') {
+        const actions = document.createElement('div');
+        actions.className = 'ai-actions';
+        actions.innerHTML = `
+          <a class="call" href="tel:0339464669">Gọi 0339 464 669</a>
+          <a href="#dat-xe" onclick="toggleAiChat()">Điền form Zalo</a>
+        `;
+        div.appendChild(actions);
+      }
       box.appendChild(div);
       box.scrollTop = box.scrollHeight;
     }
@@ -1170,35 +1185,54 @@
       const q = raw.toLowerCase().trim();
       const kmMatch = q.match(/(\d+(?:[.,]\d+)?)\s*km/);
 
-      if (kmMatch) {
-        const km = parseFloat(kmMatch[1].replace(',', '.'));
-        const is7 = q.includes('7');
-        const total = (is7 ? 15000 : 10000) + km * (is7 ? 18000 : 15000);
-        return `Ước tính ${km} km xe ${is7 ? '7 chỗ' : '4 chỗ'}: khoảng ${formatVND(Math.round(total))} (tham khảo).\nChuyến đi xa có thể báo trọn gói qua 0339 464 669.`;
+      if (q.includes('16') || q.includes('hợp đồng') || q.includes('đoàn')) {
+        return {
+          text: 'Xe 16 chỗ chỉ nhận hợp đồng du lịch, cưới hỏi, công tác trọn gói (không chạy taxi lẻ). Bạn nhắn Zalo 0339 464 669 để nhận báo giá theo tuyến.',
+          actions: true
+        };
       }
 
-      if (q.includes('16') || q.includes('hợp đồng') || q.includes('đoàn')) {
-        return 'Xe 16 chỗ bên mình chỉ nhận hợp đồng du lịch, cưới hỏi, công tác trọn gói (không chạy taxi lẻ). Bạn nhắn Zalo 0339 464 669 để nhận báo giá theo tuyến.';
+      if (kmMatch) {
+        const km = parseFloat(kmMatch[1].replace(',', '.'));
+        const is7 = /\b7\b|7 chỗ|bảy chỗ|xpander|innova/.test(q);
+        const total = (is7 ? 15000 : 10000) + km * (is7 ? 18000 : 15000);
+        return {
+          text: `Ước tính ${km} km xe ${is7 ? '7 chỗ' : '4 chỗ'}: khoảng ${formatVND(Math.round(total))} (tham khảo).\nChuyến đi xa có thể chốt trọn gói qua tổng đài.`,
+          actions: true
+        };
       }
 
       if (q.includes('cần thơ') || q.includes('tân sơn nhất') || q.includes('sài gòn') || q.includes('tphcm') || q.includes('sân bay')) {
-        return 'Có nhận chạy tuyến Cao Lãnh đi Cần Thơ, TP.HCM và Sân bay Tân Sơn Nhất 24/7. Nên gọi 0339 464 669 hoặc Zalo để chốt giá trọn gói trước khi khởi hành.';
+        return {
+          text: 'Có nhận tuyến Cao Lãnh đi Cần Thơ, TP.HCM và Sân bay Tân Sơn Nhất 24/7. Bạn nên gọi hoặc Zalo 0339 464 669 để báo giá trọn gói trước.',
+          actions: true
+        };
       }
 
       if (q.includes('giá') || q.includes('cước') || q.includes('bao nhiêu')) {
-        return 'Bảng giá tham khảo:\n• Xe 4 chỗ: 10.000đ mở cửa + 15.000đ/km\n• Xe 7 chỗ: 15.000đ mở cửa + 18.000đ/km\n• Xe 16 chỗ: hợp đồng báo giá trọn gói.';
+        return {
+          text: 'Bảng giá tham khảo:\n• Xe 4 chỗ: 10.000đ mở cửa + 15.000đ/km\n• Xe 7 chỗ: 15.000đ mở cửa + 18.000đ/km\n• Xe 16 chỗ: hợp đồng báo giá trọn gói.',
+          actions: true
+        };
       }
 
       if (q.includes('đặt') || q.includes('sdt') || q.includes('số') || q.includes('gọi') || q.includes('zalo')) {
-        return 'Đặt xe nhanh tại TP. Cao Lãnh (5–10 phút nội ô):\n• Gọi: 0339 464 669\n• Zalo: https://zalo.me/0339464669\nHoặc cuộn tới mục Đặt xe để gửi thông tin đón/trả.';
+        return {
+          text: 'Đặt xe tại TP. Cao Lãnh (5–10 phút nội ô): gọi 0339 464 669 hoặc gửi thông tin đón/trả qua Zalo.',
+          actions: true
+        };
       }
 
-      return 'Mình có thể báo nhanh cước xe 4/7 chỗ (ví dụ "15km xe 4 chỗ"), tuyến Cần Thơ / Tân Sơn Nhất hoặc hợp đồng 16 chỗ. Cần gấp bạn gọi 0339 464 669 nhé.';
+      return {
+        text: 'Mình có thể tính nhanh cước xe 4/7 chỗ (VD: "15km xe 7 chỗ"), tuyến Cần Thơ / Tân Sơn Nhất hoặc hợp đồng 16 chỗ.',
+        actions: true
+      };
     }
 
     function sendQuickAi(text) {
       appendAiMessage(text, 'user');
-      setTimeout(() => appendAiMessage(buildAiReply(text), 'bot'), 180);
+      const reply = buildAiReply(text);
+      setTimeout(() => appendAiMessage(reply.text, 'bot', reply.actions), 180);
     }
 
     function submitAiChat(e) {
@@ -1208,7 +1242,8 @@
       if (!text) return;
       appendAiMessage(text, 'user');
       input.value = '';
-      setTimeout(() => appendAiMessage(buildAiReply(text), 'bot'), 180);
+      const reply = buildAiReply(text);
+      setTimeout(() => appendAiMessage(reply.text, 'bot', reply.actions), 180);
     }
   </script>
 </body>
