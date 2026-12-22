@@ -74,49 +74,112 @@
       "https://zalo.me/0339464669"
     ]
   }
-  </script>
-
-  <!-- SCHEMA JSON-LD: FAQ -->
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    "mainEntity": [
-      {
-        "@type": "Question",
-        "name": "Số điện thoại tổng đài Taxi Cao Lãnh là số nào?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Số điện thoại và Zalo đặt Taxi Cao Lãnh (Taxi Anzen - AZ Taxi) hoạt động 24/7 là 0339 464 669."
-        }
+<!-- SCHEMA JSON-LD: LOCALBUSINESS + TAXISERVICE + FAQ (THAY CHO 2 KHỐI CŨ) -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "LocalBusiness",
+      "@id": "https://aztaxi24.online/#business",
+      "name": "Taxi Cao Lãnh - Taxi Anzen (AZ Taxi)",
+      "alternateName": ["Taxi Cao Lãnh 24/7", "AZ Taxi 24h", "Taxi Anzen Cao Lãnh"],
+      "url": "https://aztaxi24.online/",
+      "logo": "https://aztaxi24.online/logo.png",
+      "image": [
+        "https://aztaxi24.online/logo.png",
+        "https://aztaxi24.online/xe4.png",
+        "https://aztaxi24.online/xe7.png",
+        "https://aztaxi24.online/xe16.png",
+        "https://aztaxi24.online/noithat.png"
+      ],
+      "telephone": "+84339464669",
+      "priceRange": "10.000đ - 18.000đ/km",
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 10.4602,
+        "longitude": 105.6329
       },
-      {
-        "@type": "Question",
-        "name": "Giá cước Taxi Anzen tại Cao Lãnh là bao nhiêu?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Xe 4 chỗ giá mở cửa 10.000đ và 15.000đ/km. Xe 7 chỗ giá mở cửa 15.000đ và 18.000đ/km. Xe 16 chỗ chuyên chạy hợp đồng báo giá trọn gói."
-        }
+      "openingHoursSpecification": {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday",
+          "Saturday",
+          "Sunday"
+        ],
+        "opens": "00:00",
+        "closes": "23:59"
       },
-      {
-        "@type": "Question",
-        "name": "Taxi Cao Lãnh có nhận đi Cần Thơ và Sân bay Tân Sơn Nhất không?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Có. Chúng tôi chuyên tuyến Cao Lãnh đi Cần Thơ, TP.HCM, Sân bay Tân Sơn Nhất và các tỉnh miền Tây 24/7, báo giá trước không phát sinh."
-        }
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Cao Lãnh",
+        "addressRegion": "Đồng Tháp",
+        "addressCountry": "VN"
       },
-      {
-        "@type": "Question",
-        "name": "Xe 16 chỗ có chạy taxi lẻ nội ô không?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Không. Xe 16 chỗ chỉ nhận chạy hợp đồng du lịch, cưới hỏi, công tác theo tuyến và báo giá trọn gói qua điện thoại hoặc Zalo 0339 464 669."
+      "sameAs": [
+        "https://zalo.me/0339464669"
+      ]
+    },
+    {
+      "@type": "TaxiService",
+      "@id": "https://aztaxi24.online/#service",
+      "name": "Dịch vụ Taxi Anzen (AZ Taxi) Cao Lãnh",
+      "provider": {
+        "@id": "https://aztaxi24.online/#business"
+      },
+      "areaServed": [
+        { "@type": "City", "name": "TP. Cao Lãnh" },
+        { "@type": "AdministrativeArea", "name": "Huyện Cao Lãnh" },
+        { "@type": "AdministrativeArea", "name": "Đồng Tháp" },
+        { "@type": "City", "name": "Cần Thơ" },
+        { "@type": "City", "name": "TP. Hồ Chí Minh" }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://aztaxi24.online/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Số điện thoại tổng đài Taxi Cao Lãnh là số nào?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Số điện thoại và Zalo đặt Taxi Cao Lãnh (Taxi Anzen - AZ Taxi) hoạt động 24/7 là 0339 464 669."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Giá cước Taxi Anzen tại Cao Lãnh là bao nhiêu?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Xe 4 chỗ giá mở cửa 10.000đ và 15.000đ/km. Xe 7 chỗ giá mở cửa 15.000đ và 18.000đ/km. Xe 16 chỗ chuyên chạy hợp đồng báo giá trọn gói."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Taxi Cao Lãnh có nhận đi Cần Thơ và Sân bay Tân Sơn Nhất không?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Có. Chúng tôi chuyên tuyến Cao Lãnh đi Cần Thơ, TP.HCM, Sân bay Tân Sơn Nhất và các tỉnh miền Tây 24/7, báo giá trước không phát sinh."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Xe 16 chỗ có chạy taxi lẻ nội ô không?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Không. Xe 16 chỗ chỉ nhận chạy hợp đồng du lịch, cưới hỏi, công tác theo tuyến và báo giá trọn gói qua điện thoại hoặc Zalo 0339 464 669."
+          }
         }
-      }
-    ]
-  }
-  </script>
+      ]
+    }
+  ]
+}
+</script>
 
   <style>
     :root {
