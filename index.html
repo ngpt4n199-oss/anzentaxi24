@@ -3,16 +3,16 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Taxi Anzen – Đặt xe 4, 7, 16 chỗ Cao Lãnh & Liên tỉnh</title>
-  <meta name="description" content="Taxi Anzen - Dịch vụ vận tải hành khách & xe hợp đồng cá nhân tại Cao Lãnh, Đồng Tháp. Xe 4 chỗ, 7 chỗ, 16 chỗ đi nội tỉnh, Cần Thơ, TP.HCM, Sân bay Tân Sơn Nhất, Châu Đốc. Gọi 0339 464 669." />
+  <title>Taxi Anzen – Đặt xe 4, 7, 16 chỗ Cao Lãnh &amp; Liên tỉnh</title>
+  <meta name="description" content="Taxi Anzen - Dịch vụ vận tải hành khách &amp; xe hợp đồng cá nhân tại Cao Lãnh, Đồng Tháp. Xe 4 chỗ, 7 chỗ, 16 chỗ đi nội tỉnh, Cần Thơ, TP.HCM, Sân bay Tân Sơn Nhất, Châu Đốc. Gọi 0339 464 669." />
   <meta name="robots" content="index, follow" />
   <link rel="canonical" href="https://aztaxi24.online/" />
 
   <!-- Open Graph / Chia sẻ mạng xã hội -->
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://aztaxi24.online/" />
-  <meta property="og:title" content="Taxi Anzen – Đặt xe 4, 7, 16 chỗ Cao Lãnh & Liên tỉnh" />
-  <meta property="og:description" content="Dịch vụ vận tải & điều phối xe cá nhân độc lập tại Cao Lãnh, Đồng Tháp. Báo giá minh bạch trước khi đi, đón tận nơi 24/7. Hotline/Zalo: 0339 464 669." />
+  <meta property="og:title" content="Taxi Anzen – Đặt xe 4, 7, 16 chỗ Cao Lãnh &amp; Liên tỉnh" />
+  <meta property="og:description" content="Dịch vụ vận tải &amp; điều phối xe cá nhân độc lập tại Cao Lãnh, Đồng Tháp. Báo giá minh bạch trước khi đi, đón tận nơi 24/7. Hotline/Zalo: 0339 464 669." />
   <meta property="og:image" content="https://aztaxi24.online/xe4.png" />
 
   <!-- JSON-LD Structured Data: TaxiService -->
@@ -25,22 +25,10 @@
     "url": "https://aztaxi24.online/",
     "telephone": "+84339464669",
     "areaServed": [
-      {
-        "@type": "City",
-        "name": "Cao Lãnh, Đồng Tháp"
-      },
-      {
-        "@type": "City",
-        "name": "Cần Thơ"
-      },
-      {
-        "@type": "City",
-        "name": "Thành phố Hồ Chí Minh"
-      },
-      {
-        "@type": "City",
-        "name": "Châu Đốc, An Giang"
-      }
+      { "@type": "City", "name": "Cao Lãnh, Đồng Tháp" },
+      { "@type": "City", "name": "Cần Thơ" },
+      { "@type": "City", "name": "Thành phố Hồ Chí Minh" },
+      { "@type": "City", "name": "Châu Đốc, An Giang" }
     ],
     "provider": {
       "@type": "Person",
@@ -115,7 +103,6 @@
       --text: #f3f4f6;
       --text-muted: #9ca3af;
       --border: #262e3d;
-      --success: #22c55e;
       --zalo: #0068ff;
       --radius: 12px;
       --shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
@@ -136,7 +123,7 @@
       background-color: var(--bg);
       color: var(--text);
       line-height: 1.6;
-      padding-bottom: 84px; /* Chừa chỗ cho sticky bottom bar */
+      padding-bottom: 84px;
       -webkit-font-smoothing: antialiased;
     }
 
@@ -251,10 +238,8 @@
       line-height: 1.25;
       font-weight: 800;
       color: #ffffff;
-      margin-bottom: 14px;
+      margin: 0 auto 14px;
       max-width: 780px;
-      margin-left: auto;
-      margin-right: auto;
     }
 
     .hero p {
@@ -301,13 +286,11 @@
     }
 
     .hero-trust {
-      margin-top: 24px;
+      margin: 24px auto 0;
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
       gap: 12px;
       max-width: 760px;
-      margin-left: auto;
-      margin-right: auto;
     }
 
     .trust-item {
@@ -369,12 +352,13 @@
       aspect-ratio: 16 / 10;
       background-color: var(--bg-elevated);
       overflow: hidden;
-      position: relative;
       display: flex;
       align-items: center;
       justify-content: center;
       color: var(--text-muted);
       font-size: 0.85rem;
+      text-align: center;
+      padding: 8px;
     }
 
     .card-img-wrap img {
@@ -580,4 +564,728 @@
       text-align: center;
     }
 
-    /* FAQ
+    /* FAQ */
+    .faq-list {
+      max-width: 780px;
+      margin: 0 auto;
+      display: grid;
+      gap: 12px;
+    }
+
+    .faq-item {
+      background-color: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      overflow: hidden;
+    }
+
+    .faq-item summary {
+      padding: 16px 18px;
+      font-weight: 600;
+      font-size: 0.96rem;
+      cursor: pointer;
+      list-style: none;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      color: #ffffff;
+    }
+
+    .faq-item summary::-webkit-details-marker {
+      display: none;
+    }
+
+    .faq-item summary::after {
+      content: "+";
+      font-size: 1.25rem;
+      color: var(--gold);
+      font-weight: 700;
+      line-height: 1;
+    }
+
+    .faq-item[open] summary::after {
+      content: "−";
+    }
+
+    .faq-answer {
+      padding: 0 18px 16px;
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      border-top: 1px solid var(--border);
+      padding-top: 12px;
+    }
+
+    /* Footer */
+    .site-footer {
+      background-color: #090b0f;
+      border-top: 1px solid var(--border);
+      padding: 36px 0 28px;
+      font-size: 0.86rem;
+      color: var(--text-muted);
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.4fr 1fr;
+      gap: 24px;
+      margin-bottom: 24px;
+    }
+
+    @media (max-width: 680px) {
+      .footer-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .footer-title {
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: var(--gold);
+      margin-bottom: 10px;
+    }
+
+    .footer-info p {
+      margin-bottom: 6px;
+    }
+
+    .footer-links {
+      list-style: none;
+      display: grid;
+      gap: 8px;
+    }
+
+    .footer-links button {
+      background: none;
+      border: none;
+      color: var(--text-muted);
+      font-size: 0.88rem;
+      cursor: pointer;
+      padding: 0;
+      text-align: left;
+      text-decoration: underline;
+      text-decoration-color: rgba(156, 163, 175, 0.4);
+      transition: color 0.15s ease;
+    }
+
+    .footer-links button:hover {
+      color: var(--gold);
+    }
+
+    .footer-bottom {
+      border-top: 1px solid var(--border);
+      padding-top: 16px;
+      text-align: center;
+      font-size: 0.8rem;
+      color: var(--text-muted);
+    }
+
+    /* Sticky Bottom Bar */
+    .sticky-bottom-bar {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      z-index: 200;
+      background-color: rgba(13, 15, 20, 0.96);
+      backdrop-filter: blur(10px);
+      border-top: 1px solid var(--border);
+      padding: 10px 12px;
+      padding-bottom: max(10px, env(safe-area-inset-bottom));
+    }
+
+    .sticky-bar-inner {
+      max-width: 640px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1.25fr 1fr;
+      gap: 10px;
+    }
+
+    .bar-btn {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 12px 10px;
+      border-radius: 10px;
+      font-weight: 700;
+      font-size: 0.94rem;
+      text-align: center;
+      white-space: nowrap;
+    }
+
+    .bar-btn-call {
+      background-color: var(--gold);
+      color: #0d0f14;
+      animation: heartbeat 2.4s ease-in-out infinite;
+    }
+
+    .bar-btn-zalo {
+      background-color: var(--zalo);
+      color: #ffffff;
+    }
+
+    @keyframes heartbeat {
+      0%, 100% {
+        transform: scale(1);
+      }
+      50% {
+        transform: scale(1.03);
+      }
+    }
+
+    /* Policy Modal */
+    .modal-overlay {
+      position: fixed;
+      inset: 0;
+      z-index: 500;
+      background-color: rgba(0, 0, 0, 0.78);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+    }
+
+    .modal-overlay.open {
+      display: flex;
+    }
+
+    .modal-box {
+      background-color: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      max-width: 620px;
+      width: 100%;
+      max-height: 85vh;
+      display: flex;
+      flex-direction: column;
+      box-shadow: 0 20px 48px rgba(0, 0, 0, 0.6);
+    }
+
+    .modal-header {
+      padding: 16px 20px;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .modal-header h3 {
+      font-size: 1.1rem;
+      color: var(--gold);
+    }
+
+    .modal-close {
+      background: var(--bg-elevated);
+      border: 1px solid var(--border);
+      color: var(--text);
+      width: 34px;
+      height: 34px;
+      border-radius: 8px;
+      font-size: 1.2rem;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .modal-body {
+      padding: 20px;
+      overflow-y: auto;
+      font-size: 0.92rem;
+      color: var(--text-muted);
+    }
+
+    .modal-body h4 {
+      color: #ffffff;
+      margin: 14px 0 6px;
+      font-size: 0.96rem;
+    }
+
+    .modal-body h4:first-child {
+      margin-top: 0;
+    }
+
+    .modal-body p {
+      margin-bottom: 8px;
+    }
+
+    .modal-body ul {
+      padding-left: 18px;
+      margin-bottom: 10px;
+    }
+
+    .modal-body li {
+      margin-bottom: 4px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Sticky Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand">
+        <img
+          src="logo.png"
+          alt="Logo Taxi Anzen Cao Lãnh"
+          class="brand-logo"
+          onerror="this.style.display='none'"
+        />
+        <div class="brand-text">
+          <span class="brand-name">Taxi Anzen</span>
+          <span class="brand-sub">Cao Lãnh • Đồng Tháp</span>
+        </div>
+      </a>
+      <a href="tel:0339464669" class="header-call-btn" aria-label="Gọi ngay 0339 464 669">
+        <span>&#9742;</span> 0339 464 669
+      </a>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container">
+        <div class="hero-badge">Dịch vụ vận tải &amp; điều phối xe cá nhân độc lập</div>
+        <h1>Taxi Anzen – Đặt xe 4, 7, 16 chỗ Cao Lãnh &amp; Liên tỉnh</h1>
+        <p>
+          Đón tận nơi 24/7 tại Phường Cao Lãnh, Huyện Cao Lãnh (Đồng Tháp) và các tuyến liên tỉnh.
+          Báo giá rõ ràng trước khi xuất phát, xe sạch sẽ, thanh toán sau chuyến đi.
+        </p>
+        <div class="hero-actions">
+          <a href="tel:0339464669" class="btn btn-gold">&#9742; Gọi đặt xe: 0339 464 669</a>
+          <a href="#uoc-tinh-cuoc" class="btn btn-outline">Ước tính cước theo km</a>
+        </div>
+
+        <div class="hero-trust">
+          <div class="trust-item">
+            <strong>Báo giá trước khi đi</strong>
+            Biết trước cước phí dự kiến, không mập mờ phụ phí.
+          </div>
+          <div class="trust-item">
+            <strong>Phục vụ 24/7</strong>
+            Nhận đặt lịch sáng sớm, ban đêm, đưa đón sân bay.
+          </div>
+          <div class="trust-item">
+            <strong>Thanh toán sau chuyến</strong>
+            Tiền mặt hoặc chuyển khoản sau khi đến nơi an toàn.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Fleet & Transparent Pricing -->
+    <section id="bang-gia">
+      <div class="container">
+        <h2 class="section-title">Bảng giá &amp; dòng xe phục vụ</h2>
+        <p class="section-subtitle">
+          Giá cước áp dụng công khai cho các chuyến đi nội tỉnh và liên tỉnh. Vui lòng liên hệ trực tiếp để nhận báo giá trọn gói tốt hơn cho đường dài hoặc khứ hồi.
+        </p>
+
+        <div class="fleet-grid">
+          <!-- Xe 4 chỗ -->
+          <article class="card">
+            <div class="card-img-wrap">
+              <img
+                src="xe4.png"
+                alt="Xe 4 chỗ Taxi Anzen phục vụ tại Cao Lãnh"
+                onerror="this.parentElement.textContent='Hình ảnh xe 4 chỗ (xe4.png)'"
+              />
+            </div>
+            <div class="card-body">
+              <h3 class="card-title">Xe 4 chỗ</h3>
+              <p class="card-models">Toyota Vios, Honda City, VinFast VF5</p>
+              <ul class="price-list">
+                <li><span>Giá mở cửa</span><strong>10.000đ</strong></li>
+                <li><span>Đơn giá mỗi km</span><strong>15.000đ/km</strong></li>
+              </ul>
+              <p class="card-note">
+                Phù hợp di chuyển cá nhân, gia đình nhỏ đi nội tỉnh Cao Lãnh, bệnh viện, bến xe hoặc liên tỉnh.
+              </p>
+            </div>
+          </article>
+
+          <!-- Xe 7 chỗ -->
+          <article class="card">
+            <div class="card-img-wrap">
+              <img
+                src="xe7.png"
+                alt="Xe 7 chỗ Taxi Anzen phục vụ tại Cao Lãnh"
+                onerror="this.parentElement.textContent='Hình ảnh xe 7 chỗ (xe7.png)'"
+              />
+            </div>
+            <div class="card-body">
+              <h3 class="card-title">Xe 7 chỗ</h3>
+              <p class="card-models">Mitsubishi Xpander, Toyota Innova, Limo Green</p>
+              <ul class="price-list">
+                <li><span>Giá mở cửa</span><strong>15.000đ</strong></li>
+                <li><span>Đơn giá mỗi km</span><strong>18.000đ/km</strong></li>
+              </ul>
+              <p class="card-note">
+                Không gian rộng rãi, phù hợp nhóm 4–6 người, gia đình có nhiều hành lý hoặc đi sân bay.
+              </p>
+            </div>
+          </article>
+
+          <!-- Xe 16 chỗ -->
+          <article class="card">
+            <div class="card-img-wrap">
+              <img
+                src="xe16.png"
+                alt="Xe 16 chỗ hợp đồng Taxi Anzen"
+                onerror="this.parentElement.textContent='Hình ảnh xe 16 chỗ (xe16.png)'"
+              />
+            </div>
+            <div class="card-body">
+              <h3 class="card-title">Xe 16 chỗ (Hợp đồng)</h3>
+              <p class="card-models">Nhận hợp đồng tham quan, cưới hỏi, công tác</p>
+              <ul class="price-list">
+                <li><span>Hình thức tính giá</span><strong>Báo giá trọn gói</strong></li>
+                <li><span>Chạy taxi tính km lẻ</span><strong>Không áp dụng</strong></li>
+              </ul>
+              <p class="card-note">
+                Xe 16 chỗ chỉ nhận hợp đồng báo giá trọn gói theo lịch trình cụ thể qua hotline/Zalo 0339 464 669.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Fare Estimator -->
+    <section id="uoc-tinh-cuoc" style="background-color: rgba(255,255,255,0.015); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border);">
+      <div class="container">
+        <h2 class="section-title">Công cụ ước tính cước xe theo km</h2>
+        <p class="section-subtitle">
+          Nhập số km dự kiến để xem nhanh mức giá tham khảo cho xe 4 chỗ và 7 chỗ.
+        </p>
+
+        <div class="calc-box">
+          <div class="calc-grid">
+            <div class="form-group">
+              <label for="carType">Chọn loại xe</label>
+              <select id="carType" class="form-control">
+                <option value="4">Xe 4 chỗ (10.000đ + 15.000đ/km)</option>
+                <option value="7">Xe 7 chỗ (15.000đ + 18.000đ/km)</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="distanceKm">Quãng đường dự kiến (km)</label>
+              <input
+                type="number"
+                id="distanceKm"
+                class="form-control"
+                min="0"
+                step="0.5"
+                value="10"
+                placeholder="Ví dụ: 15"
+              />
+            </div>
+          </div>
+
+          <div class="calc-result">
+            <div class="calc-result-label">Cước phí ước tính</div>
+            <div class="calc-result-value" id="estimatedPrice">160.000đ</div>
+            <p class="calc-disclaimer">
+              Giá ước tính chưa bao gồm phí cầu đường/bến bãi nếu có, vui lòng gọi
+              <a href="tel:0339464669" style="color: var(--gold); font-weight: 600;">0339 464 669</a>
+              để chốt giá chính xác.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Routes & Interior -->
+    <section id="tuyen-duong">
+      <div class="container">
+        <h2 class="section-title">Khu vực &amp; tuyến đường phục vụ</h2>
+        <p class="section-subtitle">
+          Hoạt động chính tại Phường Cao Lãnh &amp; Huyện Cao Lãnh (Đồng Tháp) và nhận đưa đón liên tỉnh theo yêu cầu.
+        </p>
+
+        <div class="split-grid">
+          <ul class="route-list">
+            <li class="route-item">
+              <div>
+                <strong>Nội tỉnh Đồng Tháp</strong>
+                <span>Phường Cao Lãnh, Huyện Cao Lãnh, Sa Đéc, Hồng Ngự, Lấp Vò...</span>
+              </div>
+              <span class="route-tag">Đón 24/7</span>
+            </li>
+            <li class="route-item">
+              <div>
+                <strong>Cao Lãnh ⇄ Cần Thơ</strong>
+                <span>Sân bay Cần Thơ, bệnh viện, trung tâm Ninh Kiều</span>
+              </div>
+              <span class="route-tag">1 chiều / Khứ hồi</span>
+            </li>
+            <li class="route-item">
+              <div>
+                <strong>Cao Lãnh ⇄ TP. Hồ Chí Minh</strong>
+                <span>Đưa đón tận nơi các quận huyện, bệnh viện tuyến trên</span>
+              </div>
+              <span class="route-tag">Báo giá trước</span>
+            </li>
+            <li class="route-item">
+              <div>
+                <strong>Cao Lãnh ⇄ Sân bay Tân Sơn Nhất</strong>
+                <span>Đúng giờ bay, hỗ trợ hành lý chu đáo</span>
+              </div>
+              <span class="route-tag">Đặt lịch trước</span>
+            </li>
+            <li class="route-item">
+              <div>
+                <strong>Cao Lãnh ⇄ Châu Đốc (An Giang)</strong>
+                <span>Tham quan, hành hương, công tác theo lịch trình riêng</span>
+              </div>
+              <span class="route-tag">Xe 4/7/16 chỗ</span>
+            </li>
+          </ul>
+
+          <div class="interior-card">
+            <img
+              src="noithat.png"
+              alt="Nội thất xe sạch sẽ của Taxi Anzen"
+              onerror="this.style.display='none'"
+            />
+            <div class="interior-caption">
+              Xe được vệ sinh thường xuyên, điều hòa mát mẻ, không gian thoải mái cho cả hành trình ngắn và đường dài.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" style="background-color: rgba(255,255,255,0.015); border-top: 1px solid var(--border);">
+      <div class="container">
+        <h2 class="section-title">Câu hỏi thường gặp</h2>
+        <p class="section-subtitle">
+          Thông tin ngắn gọn giúp quý khách yên tâm trước khi đặt xe.
+        </p>
+
+        <div class="faq-list">
+          <details class="faq-item">
+            <summary>Tôi có thể đặt xe Taxi Anzen bằng cách nào?</summary>
+            <div class="faq-answer">
+              Quý khách gọi trực tiếp hoặc nhắn Zalo số <strong>0339 464 669</strong>, cho biết điểm đón, điểm đến và loại xe (4, 7 hoặc 16 chỗ). Tôi sẽ phản hồi báo giá rõ ràng trước khi xe xuất phát.
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>Thanh toán cước xe như thế nào?</summary>
+            <div class="faq-answer">
+              Quý khách thanh toán bằng tiền mặt hoặc chuyển khoản ngân hàng <strong>sau khi hoàn thành chuyến đi</strong>. Các chuyến nội tỉnh thông thường không yêu cầu đặt cọc.
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>Thời gian xe đến đón mất bao lâu?</summary>
+            <div class="faq-answer">
+              Tại khu vực trung tâm Phường Cao Lãnh và lân cận, xe thường có mặt sau khoảng 5–15 phút tùy giao thông. Với chuyến đi sân bay, sáng sớm hoặc liên tỉnh, quý khách nên hẹn trước để đảm bảo đúng giờ.
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>Chính sách hủy chuyến như thế nào?</summary>
+            <div class="faq-answer">
+              Quý khách được miễn phí hủy chuyến khi báo trước giờ đón theo thỏa thuận qua số điện thoại <strong>0339 464 669</strong>.
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-info">
+          <div class="footer-title">Taxi Anzen</div>
+          <p><strong>Mô hình:</strong> Dịch vụ vận tải &amp; điều phối xe cá nhân độc lập (không phải công ty cổ phần/TNHH và không trực thuộc hay đại diện cho bất kỳ hãng taxi nào khác).</p>
+          <p><strong>Người chịu trách nhiệm / Chủ dịch vụ:</strong> Nguyễn Phước Tân</p>
+          <p><strong>Khu vực phục vụ chính:</strong> Phường Cao Lãnh &amp; Huyện Cao Lãnh, tỉnh Đồng Tháp (81000)</p>
+          <p><strong>Hotline / Zalo duy nhất:</strong> <a href="tel:0339464669" style="color: var(--gold); font-weight: 700;">0339 464 669</a></p>
+        </div>
+
+        <div>
+          <div class="footer-title">Thông tin &amp; Chính sách</div>
+          <ul class="footer-links">
+            <li><button type="button" data-modal="privacy">Chính sách bảo mật</button></li>
+            <li><button type="button" data-modal="terms">Điều khoản dịch vụ</button></li>
+            <li><button type="button" data-modal="cancel">Chính sách hủy chuyến &amp; hoàn tiền</button></li>
+            <li><button type="button" data-modal="contact">Thông tin liên hệ &amp; minh bạch chủ dịch vụ</button></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        © <span id="currentYear">2026</span> Taxi Anzen (aztaxi24.online) — Dịch vụ vận tải &amp; điều phối xe cá nhân độc lập tại Cao Lãnh, Đồng Tháp.
+      </div>
+    </div>
+  </footer>
+
+  <!-- Sticky Bottom Bar -->
+  <div class="sticky-bottom-bar" role="navigation" aria-label="Liên hệ nhanh">
+    <div class="sticky-bar-inner">
+      <a href="tel:0339464669" class="bar-btn bar-btn-call">
+        &#9742; Gọi ngay 0339 464 669
+      </a>
+      <a href="https://zalo.me/0339464669" target="_blank" rel="noopener noreferrer" class="bar-btn bar-btn-zalo">
+        Nhắn Zalo báo giá
+      </a>
+    </div>
+  </div>
+
+  <!-- Legal Modal -->
+  <div class="modal-overlay" id="policyModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-box">
+      <div class="modal-header">
+        <h3 id="modalTitle">Chính sách</h3>
+        <button type="button" class="modal-close" id="closeModalBtn" aria-label="Đóng">&times;</button>
+      </div>
+      <div class="modal-body" id="modalBody"></div>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      // Năm hiện tại ở Footer
+      var yearEl = document.getElementById("currentYear");
+      if (yearEl) {
+        yearEl.textContent = new Date().getFullYear();
+      }
+
+      // Công cụ ước tính cước xe theo km
+      var carTypeEl = document.getElementById("carType");
+      var distanceEl = document.getElementById("distanceKm");
+      var resultEl = document.getElementById("estimatedPrice");
+
+      function formatVND(amount) {
+        return Math.round(amount).toString().replace(/\B(?=(\d{3})+(?!\d))/g, ".") + "đ";
+      }
+
+      function updateEstimate() {
+        var type = carTypeEl.value;
+        var km = parseFloat(distanceEl.value);
+        if (isNaN(km) || km < 0) {
+          km = 0;
+        }
+        var opening = type === "7" ? 15000 : 10000;
+        var perKm = type === "7" ? 18000 : 15000;
+        var total = opening + km * perKm;
+        resultEl.textContent = formatVND(total);
+      }
+
+      if (carTypeEl && distanceEl && resultEl) {
+        carTypeEl.addEventListener("change", updateEstimate);
+        distanceEl.addEventListener("input", updateEstimate);
+        updateEstimate();
+      }
+
+      // Nội dung các Modal pháp lý
+      var policies = {
+        privacy: {
+          title: "Chính sách bảo mật",
+          html:
+            "<h4>1. Thu thập thông tin</h4>" +
+            "<p>Taxi Anzen chỉ tiếp nhận các thông tin cần thiết khi quý khách chủ động gọi điện hoặc nhắn Zalo (0339 464 669), bao gồm số điện thoại, điểm đón, điểm đến và thời gian di chuyển để sắp xếp xe.</p>" +
+            "<h4>2. Cam kết sử dụng thông tin</h4>" +
+            "<ul>" +
+            "<li>Thông tin của quý khách chỉ được dùng cho mục đích điều phối và thực hiện chuyến đi.</li>" +
+            "<li>Chúng tôi cam kết không bán, không trao đổi và không chia sẻ số điện thoại hay thông tin cá nhân của khách hàng cho bên thứ ba phục vụ mục đích quảng cáo.</li>" +
+            "</ul>" +
+            "<h4>3. Liên hệ về dữ liệu cá nhân</h4>" +
+            "<p>Nếu có thắc mắc hoặc yêu cầu xóa thông tin liên lạc sau chuyến đi, quý khách vui lòng liên hệ trực tiếp Nguyễn Phước Tân qua số 0339 464 669.</p>"
+        },
+        terms: {
+          title: "Điều khoản dịch vụ",
+          html:
+            "<h4>1. Mô hình cung cấp dịch vụ</h4>" +
+            "<p>Taxi Anzen là dịch vụ vận tải hành khách và điều phối xe hợp đồng cá nhân do ông Nguyễn Phước Tân trực tiếp vận hành tại Cao Lãnh, Đồng Tháp.</p>" +
+            "<h4>2. Đặt xe &amp; Báo giá</h4>" +
+            "<ul>" +
+            "<li>Xe 4 chỗ: mở cửa 10.000đ + 15.000đ/km.</li>" +
+            "<li>Xe 7 chỗ: mở cửa 15.000đ + 18.000đ/km.</li>" +
+            "<li>Xe 16 chỗ: chỉ nhận hợp đồng báo giá trọn gói theo lịch trình.</li>" +
+            "<li>Phí cầu đường, phà hoặc bến bãi (nếu phát sinh trên tuyến đường khách chọn) sẽ được trao đổi rõ ràng trước khi đi.</li>" +
+            "</ul>" +
+            "<h4>3. Thanh toán</h4>" +
+            "<p>Quý khách thanh toán bằng tiền mặt hoặc chuyển khoản ngân hàng sau khi hoàn thành chuyến đi theo đúng thỏa thuận ban đầu.</p>"
+        },
+        cancel: {
+          title: "Chính sách hủy chuyến & hoàn tiền",
+          html:
+            "<h4>1. Hủy chuyến miễn phí</h4>" +
+            "<p>Quý khách được miễn phí hủy chuyến khi thông báo trước giờ đón theo thỏa thuận qua hotline/Zalo 0339 464 669.</p>" +
+            "<h4>2. Chuyến đi hợp đồng có đặt cọc (nếu có)</h4>" +
+            "<p>Đối với một số chuyến đi xa hoặc xe 16 chỗ hợp đồng có thỏa thuận đặt cọc trước để giữ xe, nếu quý khách báo hủy sớm theo thời gian đã thống nhất hai bên, tiền cọc sẽ được hoàn lại đầy đủ qua chuyển khoản ngân hàng.</p>" +
+            "<h4>3. Hỗ trợ xử lý</h4>" +
+            "<p>Mọi thay đổi về giờ đón, lộ trình hoặc hủy chuyến xin gọi trực tiếp 0339 464 669 để được hỗ trợ kịp thời.</p>"
+        },
+        contact: {
+          title: "Thông tin liên hệ & minh bạch chủ dịch vụ",
+          html:
+            "<p>Website <strong>aztaxi24.online</strong> được xây dựng và vận hành minh bạch bởi cá nhân:</p>" +
+            "<ul>" +
+            "<li><strong>Tên thương hiệu dịch vụ:</strong> Taxi Anzen</li>" +
+            "<li><strong>Người chịu trách nhiệm:</strong> Nguyễn Phước Tân</li>" +
+            "<li><strong>Hình thức hoạt động:</strong> Dịch vụ vận tải hành khách &amp; điều phối xe cá nhân độc lập (không phải doanh nghiệp cổ phần/TNHH và không trực thuộc bất kỳ hãng taxi nào khác).</li>" +
+            "<li><strong>Khu vực hoạt động chính:</strong> Phường Cao Lãnh &amp; Huyện Cao Lãnh, tỉnh Đồng Tháp (mã bưu chính 81000).</li>" +
+            "<li><strong>Số điện thoại / Zalo duy nhất:</strong> 0339 464 669</li>" +
+            "</ul>"
+        }
+      };
+
+      var modal = document.getElementById("policyModal");
+      var modalTitle = document.getElementById("modalTitle");
+      var modalBody = document.getElementById("modalBody");
+      var closeBtn = document.getElementById("closeModalBtn");
+
+      function openModal(key) {
+        var data = policies[key];
+        if (!data) return;
+        modalTitle.textContent = data.title;
+        modalBody.innerHTML = data.html;
+        modal.classList.add("open");
+        document.body.style.overflow = "hidden";
+      }
+
+      function closeModal() {
+        modal.classList.remove("open");
+        document.body.style.overflow = "";
+      }
+
+      var triggers = document.querySelectorAll("[data-modal]");
+      for (var i = 0; i < triggers.length; i++) {
+        triggers[i].addEventListener("click", function () {
+          openModal(this.getAttribute("data-modal"));
+        });
+      }
+
+      if (closeBtn) {
+        closeBtn.addEventListener("click", closeModal);
+      }
+
+      if (modal) {
+        modal.addEventListener("click", function (e) {
+          if (e.target === modal) {
+            closeModal();
+          }
+        });
+      }
+
+      document.addEventListener("keydown", function (e) {
+        if (e.key === "Escape" && modal.classList.contains("open")) {
+          closeModal();
+        }
+      });
+    })();
+  </script>
+</body>
+</html>
