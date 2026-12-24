@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Taxi Anzen (AZ Taxi) – Đặt Xe Cao Lãnh, Đồng Tháp 24/7</title>
-  <meta name="description" content="Taxi Anzen (AZ Taxi) do cá nhân Nguyễn Phước Tân trực tiếp vận hành tại Cao Lãnh, Đồng Tháp. Xe 4 chỗ, 7 chỗ giá cước rõ ràng, xe 16 chỗ báo giá hợp đồng. Tuyến Cần Thơ, TP.HCM, Sân bay Tân Sơn Nhất, Châu Đốc." />
+  <meta name="description" content="Taxi Anzen (AZ Taxi) – dịch vụ xe địa phương độc lập tại Cao Lãnh, Đồng Tháp. Xe 4 chỗ (10.000đ + 15.000đ/km), 7 chỗ (15.000đ + 18.000đ/km), 16 chỗ báo giá hợp đồng. Tuyến Cần Thơ, TP.HCM, Sân bay Tân Sơn Nhất, Châu Đốc." />
   <meta name="robots" content="index,follow" />
   <link rel="canonical" href="https://aztaxi24.online/" />
   <link rel="icon" type="image/png" href="logo.png" />
@@ -30,10 +30,6 @@
         "image": "https://aztaxi24.online/xe4.png",
         "telephone": "+84339464669",
         "priceRange": "10000 VND - 18000 VND/km",
-        "provider": {
-          "@type": "Person",
-          "name": "Nguyễn Phước Tân"
-        },
         "areaServed": [
           { "@type": "City", "name": "Cao Lãnh" },
           { "@type": "AdministrativeArea", "name": "Đồng Tháp" },
@@ -61,18 +57,26 @@
         "mainEntity": [
           {
             "@type": "Question",
-            "name": "Giá cước Taxi Anzen tại Cao Lãnh tính như thế nào?",
+            "name": "Số điện thoại Taxi Anzen Cao Lãnh là gì?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Xe 4 chỗ mở cửa 10.000đ và 15.000đ/km. Xe 7 chỗ mở cửa 15.000đ và 18.000đ/km. Xe 16 chỗ chỉ nhận chạy hợp đồng và báo giá trực tiếp theo lịch trình."
+              "text": "Hotline và Zalo đặt xe trực tiếp tại Cao Lãnh, Đồng Tháp là 0339 464 669, hỗ trợ 24/7."
             }
           },
           {
             "@type": "Question",
-            "name": "Taxi Anzen có nhận đi tỉnh và đưa đón sân bay không?",
+            "name": "Giá cước xe 4 chỗ và 7 chỗ tính thế nào?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Có. Dịch vụ nhận đưa đón nội ô Cao Lãnh và các tuyến liên tỉnh như Cần Thơ, TP. Hồ Chí Minh, Sân bay Tân Sơn Nhất và Châu Đốc theo giá thỏa thuận trước khi khởi hành."
+              "text": "Xe 4 chỗ mở cửa 10.000đ và 15.000đ/km; xe 7 chỗ mở cửa 15.000đ và 18.000đ/km. Xe 16 chỗ báo giá hợp đồng riêng."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Taxi Anzen có nhận đi Cần Thơ, TP.HCM và sân bay không?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Có. Dịch vụ nhận tuyến Cao Lãnh đi Cần Thơ, TP. Hồ Chí Minh, Sân bay Tân Sơn Nhất và Châu Đốc với giá thỏa thuận trước."
             }
           },
           {
@@ -80,7 +84,7 @@
             "name": "Dịch vụ có xuất hóa đơn VAT doanh nghiệp không?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Không. Đây là dịch vụ vận tải địa phương cá nhân do Nguyễn Phước Tân trực tiếp vận hành, không xuất hóa đơn VAT doanh nghiệp nhưng có xác nhận hành trình khi khách yêu cầu."
+              "text": "Không. Đây là dịch vụ vận tải địa phương độc lập tại Cao Lãnh, Đồng Tháp, không xuất hóa đơn VAT doanh nghiệp; có xác nhận hành trình khi khách yêu cầu."
             }
           }
         ]
@@ -92,9 +96,8 @@
   <style>
     :root {
       --bg: #0d0f14;
-      --bg-soft: #131720;
       --card: rgba(255, 255, 255, 0.045);
-      --card-strong: rgba(255, 255, 255, 0.07);
+      --card-strong: rgba(255, 255, 255, 0.075);
       --gold: #f5b921;
       --gold-light: #ffd970;
       --gold-line: rgba(245, 185, 33, 0.34);
@@ -182,7 +185,7 @@
       font-size: 0.92rem;
       border: 1px solid var(--gold-line);
       cursor: pointer;
-      transition: background 0.2s ease, transform 0.2s ease;
+      transition: background 0.2s ease, transform 0.2s ease, border-color 0.2s ease;
     }
     .btn-gold {
       background: linear-gradient(135deg, #f5b921, #ffd970);
@@ -237,7 +240,7 @@
       letter-spacing: 0.1px;
     }
     h3 { margin: 0 0 6px; font-size: 1.08rem; color: var(--text); }
-    .lead { color: var(--muted); margin: 0 0 16px; font-size: 1rem; }
+    .lead { color: var(--muted); margin: 0 0 14px; font-size: 1rem; }
     .muted { color: var(--muted); font-size: 0.92rem; }
 
     /* Hero Layout */
@@ -259,13 +262,21 @@
       padding: 5px 11px;
       border-radius: 999px;
     }
+    .summary-box {
+      padding: 12px 14px;
+      border-radius: 12px;
+      background: rgba(245, 185, 33, 0.07);
+      border: 1px solid var(--gold-line);
+      font-size: 0.92rem;
+      color: var(--text);
+      margin-bottom: 14px;
+    }
     .trust-note {
-      margin-top: 14px;
       padding: 12px 14px;
       border-left: 3px solid var(--gold);
       background: rgba(255, 255, 255, 0.03);
       border-radius: 0 10px 10px 0;
-      font-size: 0.88rem;
+      font-size: 0.9rem;
       color: var(--muted);
     }
 
@@ -286,10 +297,15 @@
       border-color: var(--gold);
     }
 
-    /* Grids */
+    /* Grids & Table */
     .grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 16px; }
     .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 16px; }
     .grid-4 { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 14px; }
+
+    .table-wrap { overflow-x: auto; margin-bottom: 18px; }
+    table { width: 100%; border-collapse: collapse; text-align: left; font-size: 0.92rem; }
+    th, td { padding: 10px 10px; border-bottom: 1px solid rgba(255, 255, 255, 0.08); }
+    th { color: var(--gold-light); border-bottom-color: var(--gold-line); }
 
     .price-tag { font-size: 1.26rem; font-weight: 800; color: var(--gold-light); margin: 6px 0; }
     .calc-out { font-size: 1.18rem; font-weight: 800; color: var(--gold-light); margin-top: 4px; }
@@ -366,7 +382,7 @@
       <nav class="nav-right">
         <a class="nav-link" href="#bang-gia">Bảng giá</a>
         <a class="nav-link" href="#doi-xe">Đội xe</a>
-        <a class="nav-link" href="#minh-bach">Thông tin</a>
+        <a class="nav-link" href="#faq">FAQ</a>
         <a class="btn btn-gold call-heartbeat" href="tel:0339464669">Gọi 0339 464 669</a>
       </nav>
     </div>
@@ -383,9 +399,12 @@
             <span class="chip">Báo giá trước khi đi</span>
           </div>
           <h1>Taxi Anzen (AZ Taxi) – Đưa Đón Cao Lãnh &amp; Liên Tỉnh</h1>
-          <p class="lead">Dịch vụ xe 4 chỗ, 7 chỗ và xe hợp đồng 16 chỗ tại Cao Lãnh, Đồng Tháp. Nhận đưa đón nội ô và các tuyến Cần Thơ, TP. Hồ Chí Minh, Sân bay Tân Sơn Nhất, Châu Đốc.</p>
+          <div class="summary-box">
+            <strong>Tóm tắt nhanh:</strong> Dịch vụ xe địa phương độc lập tại <strong>Cao Lãnh, Đồng Tháp</strong> · Hotline/Zalo: <strong>0339 464 669</strong> · Xe 4 chỗ: 10.000đ + 15.000đ/km · Xe 7 chỗ: 15.000đ + 18.000đ/km · Xe 16 chỗ: báo giá hợp đồng.
+          </div>
+          <p class="lead">Nhận đưa đón nội ô Cao Lãnh và các tuyến Cần Thơ, TP. Hồ Chí Minh, Sân bay Tân Sơn Nhất, Châu Đốc.</p>
           <div class="trust-note">
-            <strong>Thông tin vận hành:</strong> Dịch vụ vận tải địa phương cá nhân do <strong>Nguyễn Phước Tân</strong> trực tiếp điều phối. Không mạo danh hãng taxi lớn, không xuất hóa đơn VAT doanh nghiệp.
+            <strong>Mô hình dịch vụ:</strong> Dịch vụ xe địa phương độc lập tại Cao Lãnh, Đồng Tháp. Giá cước niêm yết rõ ràng, không xuất hóa đơn VAT doanh nghiệp.
           </div>
         </div>
 
@@ -413,6 +432,41 @@
     <section id="bang-gia">
       <div class="container">
         <h2>Bảng Giá Cước Minh Bạch</h2>
+
+        <div class="glass table-wrap">
+          <h3 style="margin-bottom: 10px;">Tóm Tắt Cước Xe Tại Cao Lãnh, Đồng Tháp</h3>
+          <table>
+            <thead>
+              <tr>
+                <th>Loại xe</th>
+                <th>Mở cửa</th>
+                <th>Đơn giá / km</th>
+                <th>Hình thức phục vụ</th>
+              </tr>
+            </thead>
+            <tbody class="muted">
+              <tr>
+                <td><strong>Xe 4 chỗ</strong></td>
+                <td>10.000đ</td>
+                <td>15.000đ/km</td>
+                <td>Nội ô Cao Lãnh, tuyến gần, liên tỉnh</td>
+              </tr>
+              <tr>
+                <td><strong>Xe 7 chỗ</strong></td>
+                <td>15.000đ</td>
+                <td>18.000đ/km</td>
+                <td>Gia đình, nhóm 4–6 khách, hành lý</td>
+              </tr>
+              <tr>
+                <td><strong>Xe 16 chỗ</strong></td>
+                <td>Hợp đồng</td>
+                <td>Báo giá trực tiếp</td>
+                <td>Chỉ nhận hợp đồng theo lịch trình</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
         <div class="grid-3" style="margin-bottom: 18px;">
           <article class="glass">
             <h3>Xe 4 Chỗ</h3>
@@ -522,17 +576,41 @@
       </div>
     </section>
 
+    <!-- FAQ hiển thị trực tiếp -->
+    <section id="faq">
+      <div class="container">
+        <h2>Câu Hỏi Thường Gặp</h2>
+        <div class="grid-2">
+          <article class="glass">
+            <h3>Số điện thoại Taxi Anzen Cao Lãnh là gì?</h3>
+            <p class="muted" style="margin: 0;">Hotline và Zalo đặt xe trực tiếp tại Cao Lãnh, Đồng Tháp là <strong>0339 464 669</strong>, hỗ trợ 24/7.</p>
+          </article>
+          <article class="glass">
+            <h3>Giá cước xe 4 chỗ và 7 chỗ tính thế nào?</h3>
+            <p class="muted" style="margin: 0;">Xe 4 chỗ mở cửa 10.000đ và 15.000đ/km; xe 7 chỗ mở cửa 15.000đ và 18.000đ/km. Xe 16 chỗ báo giá hợp đồng riêng.</p>
+          </article>
+          <article class="glass">
+            <h3>Taxi Anzen có nhận đi Cần Thơ, TP.HCM và sân bay không?</h3>
+            <p class="muted" style="margin: 0;">Có. Dịch vụ nhận tuyến Cao Lãnh đi Cần Thơ, TP. Hồ Chí Minh, Sân bay Tân Sơn Nhất và Châu Đốc với giá thỏa thuận trước.</p>
+          </article>
+          <article class="glass">
+            <h3>Dịch vụ có xuất hóa đơn VAT doanh nghiệp không?</h3>
+            <p class="muted" style="margin: 0;">Không. Đây là dịch vụ vận tải địa phương độc lập tại Cao Lãnh, Đồng Tháp, không xuất hóa đơn VAT doanh nghiệp; có xác nhận hành trình khi khách yêu cầu.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
     <!-- Thông tin minh bạch & Pháp lý -->
     <section id="minh-bach">
       <div class="container">
-        <h2>Thông Tin Đơn Vị Vận Hành &amp; Chính Sách</h2>
+        <h2>Thông Tin Dịch Vụ &amp; Chính Sách</h2>
         <div class="glass">
           <p class="muted" style="margin-top: 0;">
             <strong>Tên dịch vụ:</strong> Taxi Anzen (AZ Taxi)<br />
-            <strong>Người vận hành cá nhân:</strong> Nguyễn Phước Tân<br />
             <strong>Khu vực hoạt động:</strong> Cao Lãnh, Đồng Tháp (Mã bưu chính 81000)<br />
             <strong>Hotline / Zalo:</strong> <a href="tel:0339464669">0339 464 669</a><br />
-            <strong>Phạm vi dịch vụ:</strong> Vận tải hành khách địa phương cá nhân, không mạo danh thương hiệu lớn và không xuất hóa đơn VAT doanh nghiệp.
+            <strong>Phạm vi dịch vụ:</strong> Vận tải hành khách địa phương độc lập, không xuất hóa đơn VAT doanh nghiệp.
           </p>
           <div class="legal-links">
             <button class="btn btn-glass" type="button" data-legal="privacy">Chính sách bảo mật</button>
@@ -546,7 +624,7 @@
 
   <footer>
     <div class="container">
-      Taxi Anzen (AZ Taxi) · Vận hành cá nhân: Nguyễn Phước Tân · Cao Lãnh, Đồng Tháp (81000) · <a href="tel:0339464669">0339 464 669</a>
+      Taxi Anzen (AZ Taxi) · Cao Lãnh, Đồng Tháp (81000) · <a href="tel:0339464669">0339 464 669</a>
     </div>
   </footer>
 
@@ -606,7 +684,7 @@
       },
       terms: {
         title: 'Điều khoản sử dụng',
-        body: '<p>Taxi Anzen (AZ Taxi) là dịch vụ vận tải địa phương cá nhân do Nguyễn Phước Tân trực tiếp vận hành, không mạo danh các hãng taxi lớn và không xuất hóa đơn VAT doanh nghiệp.</p><p>Giá cước tham khảo: Xe 4 chỗ mở cửa 10.000đ, 15.000đ/km; xe 7 chỗ mở cửa 15.000đ, 18.000đ/km; xe 16 chỗ chỉ nhận chạy hợp đồng và báo giá trực tiếp trước khi khởi hành. Phí cầu đường, bến bãi hoặc thời gian chờ được thỏa thuận trước.</p>'
+        body: '<p>Taxi Anzen (AZ Taxi) là dịch vụ vận tải hành khách địa phương độc lập tại Cao Lãnh, Đồng Tháp, không xuất hóa đơn VAT doanh nghiệp.</p><p>Giá cước tham khảo: Xe 4 chỗ mở cửa 10.000đ, 15.000đ/km; xe 7 chỗ mở cửa 15.000đ, 18.000đ/km; xe 16 chỗ chỉ nhận chạy hợp đồng và báo giá trực tiếp trước khi khởi hành. Phí cầu đường, bến bãi hoặc thời gian chờ được thỏa thuận trước.</p>'
       },
       complaint: {
         title: 'Quy trình giải quyết khiếu nại & Đặt cọc',
